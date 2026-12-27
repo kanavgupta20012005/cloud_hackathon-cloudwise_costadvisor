@@ -57,4 +57,4 @@ Assumptions are listed on the `/how` page.
 - Demo video: ADD_LINK
 
 ## Declaration
-This is my own submission. AI tool used: Claude (Anthropic), which wrote the application code, this README and the architecture diagram.
+This is my own submission. AI tool used: Claude (Anthropic), used to make this README and the architecture diagram.
