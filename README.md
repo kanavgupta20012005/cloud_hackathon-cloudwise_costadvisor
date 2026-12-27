@@ -51,9 +51,9 @@ Example body for `POST /api/estimate`:
 Assumptions are listed on the `/how` page.
 
 ## Important links
-- Live demo: https://cloud-hackathon-cloudwise-costadvis.vercel.app/
-- Health: 
-- Demo video: 
+- Live demo: https://cloud-hackathon-cloudwise-costadvis.vercel.app
+- Health: https://cloud-hackathon-cloudwise-costadvis.vercel.app/health
+- Demo video & architecture image (drive): https://drive.google.com/drive/folders/1mhUmnD8eRDaY141B5n2nnX--w_JQjgOC?usp=sharing
 
 ## Declaration
 This is my own submission. AI was used to make this README and the architecture diagram.
