@@ -2,8 +2,8 @@
 
 ## Project overview
 - Project: CloudWise
-- Name: Pooja Baghel
-- Roll number: 2026b01030009
+- Name: Kanav Gupta
+- Roll number: 2026b01030015
 - Problem chosen: 2 (CloudWise)
 - Summary: Advises service model, deployment model and monthly cloud cost.
 
